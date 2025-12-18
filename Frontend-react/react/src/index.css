@@ -1,0 +1,10 @@
+body { font-family: Inter, Arial; max-width: 900px; margin: 24px auto; padding: 0 16px; }
+
+header { display:flex; justify-content:space-between; align-items:center; margin-bottom: 12px; }
+table { width:100%; border-collapse: collapse; margin-top: 12px; }
+th, td { border:1px solid #ddd; padding:8px; text-align:left; }
+tr:nth-child(even){ background:#fafafa }
+form { display:flex; gap:8px; flex-wrap:wrap; }
+input, select { padding:8px; border-radius:6px; border:1px solid #ddd; }
+button { padding:8px 12px; border-radius:6px; border:none; cursor:pointer; }
+.muted { color:#666; font-size:0.9rem }
